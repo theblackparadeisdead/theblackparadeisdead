@@ -3,7 +3,7 @@
 <!--
 **theblackparadeisdead/theblackparadeisdead** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-![image alt](https://github.com/theblackparadeisdead/theblackparadeisdead/blob/fe069c9af8f38c55064210166d47166244a63785/tumblr_mzc3ikV2pw1tpb8vqo1_500.gif)
+![image alt](https://github.com/theblackparadeisdead/theblackparadeisdead/blob/main/tumblr_mzc3ikV2pw1tpb8vqo1_500.gif?raw=true)
 
 Here are some ideas to get you started:
 
