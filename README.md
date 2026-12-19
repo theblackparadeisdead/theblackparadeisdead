@@ -20,5 +20,8 @@ basic dni :)
 09:09 AM[Soulvester c&h] You’re being very cringe right now just so you know🙂☺
 
 
+02:30 PM[life is beautiful!] *wipes tears and snot on greg's abs*
+
+
 
 <img src="emo-clutch.gif" width="120">
