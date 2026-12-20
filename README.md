@@ -23,5 +23,9 @@ basic dni :)
 02:30 PM[life is beautiful!] *wipes tears and snot on greg's abs*
 
 
+05:50 PM[squirm offtab] why are you trying to age play with me
+
+
+
 
 <img src="emo-clutch.gif" width="120">
