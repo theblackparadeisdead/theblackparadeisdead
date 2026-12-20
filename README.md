@@ -28,4 +28,4 @@ basic dni :)
 
 
 
-<img src="emo-clutch.gif" width="100">
+<img src="emo-clutch.gif" width="90">
